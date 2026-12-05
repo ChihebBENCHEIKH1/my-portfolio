@@ -41,6 +41,7 @@ export const textContent = {
     researchRole: "Co-author · Research and writing · Unpublished manuscript",
     businessLinkLabel: "Explore BiancoToro’s services",
     contactDescription: "For product engineering, agentic AI workflows or an architecture and security review, get in touch or start a conversation with BiancoToro.",
+    hiringContactLabel: "Hiring for backend, cloud, or applied AI? Let’s talk.",
     businessContactLabel: "Discuss an architecture review",
     openSourceSummary: "contributions and projects",
     caseStudiesLabel: "Read the case studies",

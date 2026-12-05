@@ -4,6 +4,8 @@ import { useLanguage } from "../context/LanguageContext";
 import { ContactSubmissionError, submitInquiry } from "../utils/contact";
 import "./Contact.css";
 
+const linkedinUrl = "https://www.linkedin.com/in/chiheb-ben-cheikh/";
+
 export function Contact({ titles }: { titles: any }) {
   const { lang } = useLanguage();
   const t = titles[lang];
@@ -136,6 +138,14 @@ export function Contact({ titles }: { titles: any }) {
             {t.contactDescription}
           </motion.p>
 
+          {t.hiringContactLabel && (
+            <p style={{ marginBottom: "1rem" }}>
+              <a href={linkedinUrl} style={{ color: "#00f0ff", textUnderlineOffset: "4px" }}>
+                {t.hiringContactLabel}
+              </a>
+            </p>
+          )}
+
           <a href="https://biancotoro.com/#contact" target="_blank" rel="noopener noreferrer"
             style={{ color: "#00f0ff", display: "inline-block", marginBottom: "1.5rem", textUnderlineOffset: "4px" }}>
             {t.businessContactLabel} ↗
@@ -193,7 +203,7 @@ export function Contact({ titles }: { titles: any }) {
               github.com/ChihebBENCHEIKH1
               <span className="sr-only">(opens in new tab)</span>
             </a>
-            <a href="https://www.linkedin.com/in/chiheb-ben-cheikh/" target="_blank" rel="noopener noreferrer"
+            <a href={linkedinUrl} target="_blank" rel="noopener noreferrer"
               className="channel-link"
               style={{ "--accent": "#ffb800" } as CSSProperties}
             >
