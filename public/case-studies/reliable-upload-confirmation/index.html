@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reliable upload confirmation | Chiheb Ben Cheikh</title>
+  <meta name="description" content="How I moved file scanning to a background worker and used a transactional outbox to handle failed Pub/Sub publishes.">
+  <meta name="author" content="Chiheb Ben Cheikh">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/">
+  <link rel="stylesheet" href="/case-studies/styles.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Reliable upload confirmation | Chiheb Ben Cheikh">
+  <meta property="og:description" content="How I moved file scanning to a background worker and used a transactional outbox to handle failed Pub/Sub publishes.">
+  <meta property="og:url" content="https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Making file upload confirmation resilient to slow scans",
+  "description": "How I moved file scanning to a background worker and used a transactional outbox to handle failed Pub/Sub publishes.",
+  "url": "https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/",
+  "mainEntityOfPage": "https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "https://www.chihebbencheikh.com/#person",
+    "name": "Chiheb Ben Cheikh",
+    "url": "https://www.chihebbencheikh.com/"
+  }
+}
+  </script>
+</head>
+<body>
+<main>
+  <nav aria-label="Main">
+    <a href="/">← Portfolio</a>
+  </nav>
+  <article>
+    <p class="eyebrow">Backend and cloud case study</p>
+    <h1>Making file upload confirmation resilient to slow scans</h1>
+    <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
+    <p class="intro">Uploads were scanned inside the confirmation request. A busy scanner could make a mobile client time out while waiting for a verdict.</p>
+    <h2>Persisting the work before acknowledging the upload</h2>
+    <p>I moved scanning into a background worker. The API now records the queued status and the event to publish in the same database transaction. Once that commit succeeds, it returns HTTP 202 with a scan ID. A separate worker sends the event to Google Cloud Pub/Sub.</p>
+    <h2>Handling failed publishes and retries</h2>
+    <p>If publication fails, the worker records the error and schedules a retry. When it exhausts its retry budget, it retains the failed event for investigation. Clients handle the queued status and can check for a verdict later. A repeated confirmation after a clean scan returns the existing verdict and scan ID.</p>
+    <h2>Cloud configuration</h2>
+    <p>I extended the Terraform module to support filtered Pub/Sub subscriptions and scoped a publisher’s IAM grants to a single topic. A teammate completed the production configuration and wired those settings through the top-level Terraform variables.</p>
+    <h2>How I verified it</h2>
+    <p>I verified the handoff and confirmation replay with local API tests backed by SQLite. Publisher tests simulated a Pub/Sub failure and verified that the event stayed pending with a retry scheduled. The checks cover application behavior under simulated failures.</p>
+    <section class="callout" aria-label="Contact">
+      <h2>Discuss backend or cloud engineering</h2>
+      <p><a href="https://www.linkedin.com/in/chiheb-ben-cheikh/">Connect with me on LinkedIn →</a></p>
+    </section>
+  </article>
+  <footer>
+    <p>Related case study · <a href="/case-studies/finrag-retrieval-evaluation/">Evaluating retrieval quality in FinRAG</a></p>
+  </footer>
+</main>
+</body>
+</html>
