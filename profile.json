@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "canonical_url": "https://www.chihebbencheikh.com/",
   "language": "en",
-  "generated_at": "2026-12-05T17:01:20.006Z",
+  "generated_at": "2026-12-05T17:17:26.416Z",
   "title": "Chiheb Ben Cheikh | Founder & Software Architect",
   "description": "Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.",
   "structured_data": [
@@ -277,9 +277,13 @@
     {
       "id": "Contact",
       "heading": "Open A Channel",
-      "text": "接続通信 07 — GET IN TOUCH Open A Channel For product engineering, agentic AI workflows or an architecture and security review, get in touch or start a conversation with BiancoToro. Discuss an architecture review ↗// SECURE CHANNELS contact@chihebbencheikh.comgithub.com/ChihebBENCHEIKH1(opens in new tab)linkedin/chiheb-ben-cheikh(opens in new tab)STATUS: ACTIVE | SIGNAL: STRONG",
+      "text": "接続通信 07 — GET IN TOUCH Open A Channel For product engineering, agentic AI workflows or an architecture and security review, get in touch or start a conversation with BiancoToro. Hiring for backend, cloud, or applied AI? Let’s talk. Discuss an architecture review ↗// SECURE CHANNELS contact@chihebbencheikh.comgithub.com/ChihebBENCHEIKH1(opens in new tab)linkedin/chiheb-ben-cheikh(opens in new tab)STATUS: ACTIVE | SIGNAL: STRONG",
       "source_url": "https://www.chihebbencheikh.com/#Contact",
       "links": [
+        {
+          "label": "Hiring for backend, cloud, or applied AI? Let’s talk.",
+          "url": "https://www.linkedin.com/in/chiheb-ben-cheikh/"
+        },
         {
           "label": "Discuss an architecture review ↗",
           "url": "https://biancotoro.com/#contact"

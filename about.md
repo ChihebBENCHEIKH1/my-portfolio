@@ -4,7 +4,7 @@ Founder of BiancoToro Technologies. Software architecture, product engineering, 
 
 Source: <https://www.chihebbencheikh.com/>
 Language: en
-Export generated: 2026-12-05T17:01:20.006Z
+Export generated: 2026-12-05T17:17:26.416Z
 JSON: <https://www.chihebbencheikh.com/profile.json>
 
 ## Home
@@ -70,10 +70,11 @@ Source: <https://www.chihebbencheikh.com/#Testimonials>
 
 ## Open A Channel
 
-接続通信 07 — GET IN TOUCH Open A Channel For product engineering, agentic AI workflows or an architecture and security review, get in touch or start a conversation with BiancoToro. Discuss an architecture review ↗// SECURE CHANNELS contact@chihebbencheikh.comgithub.com/ChihebBENCHEIKH1(opens in new tab)linkedin/chiheb-ben-cheikh(opens in new tab)STATUS: ACTIVE | SIGNAL: STRONG
+接続通信 07 — GET IN TOUCH Open A Channel For product engineering, agentic AI workflows or an architecture and security review, get in touch or start a conversation with BiancoToro. Hiring for backend, cloud, or applied AI? Let’s talk. Discuss an architecture review ↗// SECURE CHANNELS contact@chihebbencheikh.comgithub.com/ChihebBENCHEIKH1(opens in new tab)linkedin/chiheb-ben-cheikh(opens in new tab)STATUS: ACTIVE | SIGNAL: STRONG
 
 Source: <https://www.chihebbencheikh.com/#Contact>
 
+- Hiring for backend, cloud, or applied AI? Let’s talk.: <https://www.linkedin.com/in/chiheb-ben-cheikh/>
 - Discuss an architecture review ↗: <https://biancotoro.com/#contact>
 - contact@chihebbencheikh.com: <mailto:contact@chihebbencheikh.com>
 - github.com/ChihebBENCHEIKH1(opens in new tab): <https://github.com/ChihebBENCHEIKH1>

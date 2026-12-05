@@ -4,7 +4,7 @@ Gründer von BiancoToro Technologies. Softwarearchitektur, Produktentwicklung, a
 
 Source: <https://www.chihebbencheikh.com/de/>
 Language: de
-Export generated: 2026-12-05T17:01:20.006Z
+Export generated: 2026-12-05T17:17:26.416Z
 JSON: <https://www.chihebbencheikh.com/de/profile.json>
 
 ## Home
