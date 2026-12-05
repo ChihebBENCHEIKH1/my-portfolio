@@ -13,6 +13,10 @@
   <meta property="og:title" content="Reliable upload confirmation | Chiheb Ben Cheikh">
   <meta property="og:description" content="How I moved file scanning to a background worker and used a transactional outbox to handle failed Pub/Sub publishes.">
   <meta property="og:url" content="https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/">
+  <meta property="og:image" content="https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/featured.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The upload API records the queued scan and outbox event, then returns HTTP 202 after commit. A failed Pub/Sub publish leaves the event pending for a retry.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
