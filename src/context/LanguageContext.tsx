@@ -18,14 +18,14 @@ const metadata = {
     language: "en",
     locale: "en_US",
     title: "Chiheb Ben Cheikh | Backend & Cloud Engineer",
-    description: "Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.",
+    description: "Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on distributed systems, developer tools and applied AI.",
   },
   de: {
     path: "/de/",
     language: "de",
     locale: "de_DE",
-    title: "Chiheb Ben Cheikh | Gründer & Softwarearchitekt",
-    description: "Gründer von BiancoToro Technologies. Softwarearchitektur, Produktentwicklung, agentische KI und Cloud-Systeme. Projekte und Open-Source-Beiträge.",
+    title: "Chiheb Ben Cheikh | Backend & Cloud Engineer",
+    description: "Chiheb Ben Cheikh entwickelt Backend- und Cloud-Systeme. Seine Fallstudien behandeln verteilte Systeme, Entwicklerwerkzeuge und angewandte KI.",
   },
 };
 

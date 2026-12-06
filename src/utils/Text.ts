@@ -287,7 +287,7 @@ export const textContent = {
       "Sicherheitsbewusst",
       "Unermüdlich",
     ],
-    myInfo: "Gründer · Softwarearchitekt",
+    myInfo: "Backend & Cloud Engineer",
     headerTitle:
       "Ich bin Chiheb Ben Cheikh, Gründer von BiancoToro Technologies. Mein Fokus liegt auf Produktentwicklung, agentischer KI und Cloud-Architektur.",
     headerDescription:
