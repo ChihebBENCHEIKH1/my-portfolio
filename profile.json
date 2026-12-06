@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "canonical_url": "https://www.chihebbencheikh.com/",
   "language": "en",
-  "generated_at": "2026-12-06T08:24:55.940Z",
+  "generated_at": "2026-12-06T11:13:01.060Z",
   "title": "Chiheb Ben Cheikh | Backend & Cloud Engineer",
-  "description": "Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.",
+  "description": "Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on distributed systems, developer tools and applied AI.",
   "structured_data": [
     {
       "@context": "https://schema.org",
@@ -16,8 +16,9 @@
       "url": "https://www.chihebbencheikh.com/",
       "image": "https://www.chihebbencheikh.com/og-image.png",
       "email": "mailto:contact@chihebbencheikh.com",
-      "description": "Founder of BiancoToro Technologies SUARL in Tunisia. Software architecture, product engineering, agentic AI and cloud operations. Current work includes ControlResell with Guimauve Digital.",
+      "description": "Backend and cloud engineer. Founder of BiancoToro Technologies SUARL in Tunisia. Software architecture, product engineering, agentic AI and cloud operations. Current work includes ControlResell with Guimauve Digital.",
       "jobTitle": [
+        "Backend & Cloud Engineer",
         "Founder",
         "Software Architect"
       ],

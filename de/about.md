@@ -1,15 +1,15 @@
-# Chiheb Ben Cheikh | Gründer & Softwarearchitekt
+# Chiheb Ben Cheikh | Backend & Cloud Engineer
 
-Gründer von BiancoToro Technologies. Softwarearchitektur, Produktentwicklung, agentische KI und Cloud-Systeme. Projekte und Open-Source-Beiträge.
+Chiheb Ben Cheikh entwickelt Backend- und Cloud-Systeme. Seine Fallstudien behandeln verteilte Systeme, Entwicklerwerkzeuge und angewandte KI.
 
 Source: <https://www.chihebbencheikh.com/de/>
 Language: de
-Export generated: 2026-12-06T08:24:55.940Z
+Export generated: 2026-12-06T11:13:01.060Z
 JSON: <https://www.chihebbencheikh.com/de/profile.json>
 
 ## Home
 
-未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Gründer · Softwarearchitekt Ich bin Chiheb Ben Cheikh, Gründer von BiancoToro Technologies. Mein Fokus liegt auf Produktentwicklung, agentischer KI und Cloud-Architektur. KONTAKTIEREN SIE UNSFallstudien lesen LLMRAGReActPythonFastAPITypeScriptNext.jsDocker
+未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Backend & Cloud Engineer Ich bin Chiheb Ben Cheikh, Gründer von BiancoToro Technologies. Mein Fokus liegt auf Produktentwicklung, agentischer KI und Cloud-Architektur. KONTAKTIEREN SIE UNSFallstudien lesen LLMRAGReActPythonFastAPITypeScriptNext.jsDocker
 
 Source: <https://www.chihebbencheikh.com/de/#Home>
 

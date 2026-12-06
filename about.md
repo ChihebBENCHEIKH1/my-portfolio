@@ -1,10 +1,10 @@
 # Chiheb Ben Cheikh | Backend & Cloud Engineer
 
-Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.
+Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on distributed systems, developer tools and applied AI.
 
 Source: <https://www.chihebbencheikh.com/>
 Language: en
-Export generated: 2026-12-06T08:24:55.940Z
+Export generated: 2026-12-06T11:13:01.060Z
 JSON: <https://www.chihebbencheikh.com/profile.json>
 
 ## Home
