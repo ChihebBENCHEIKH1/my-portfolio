@@ -1,20 +1,20 @@
-# Chiheb Ben Cheikh | Founder & Software Architect
+# Chiheb Ben Cheikh | Backend & Cloud Engineer
 
 Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.
 
 Source: <https://www.chihebbencheikh.com/>
 Language: en
-Export generated: 2026-12-05T17:17:26.416Z
+Export generated: 2026-12-06T08:24:55.940Z
 JSON: <https://www.chihebbencheikh.com/profile.json>
 
 ## Home
 
-未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Founder · Software Architect I'm Chiheb Ben Cheikh, founder of BiancoToro Technologies. I work on product engineering, agentic AI and cloud architecture. GET IN TOUCHView Work LLMRAGReActPythonFastAPITypeScriptNext.jsDocker
+未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Backend & Cloud Engineer I'm Chiheb Ben Cheikh, founder of BiancoToro Technologies. I work on product engineering, agentic AI and cloud architecture. GET IN TOUCHEngineering case studies LLMRAGReActPythonFastAPITypeScriptNext.jsDocker
 
 Source: <https://www.chihebbencheikh.com/#Home>
 
 - GET IN TOUCH: <https://www.chihebbencheikh.com/#Contact>
-- View Work: <https://www.chihebbencheikh.com/#Projects>
+- Engineering case studies: <https://www.chihebbencheikh.com/#case-studies>
 - https://www.chihebbencheikh.com/#About: <https://www.chihebbencheikh.com/#About>
 
 ## Neural Profile
@@ -46,7 +46,7 @@ Source: <https://www.chihebbencheikh.com/#Projects>
 
 ## Open Source
 
-貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Read the case studies Reliable upload confirmation →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →
+貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Engineering case studies Reliable upload confirmation →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →
 
 Source: <https://www.chihebbencheikh.com/#OpenSource>
 

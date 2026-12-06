@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "canonical_url": "https://www.chihebbencheikh.com/",
   "language": "en",
-  "generated_at": "2026-12-05T17:17:26.416Z",
-  "title": "Chiheb Ben Cheikh | Founder & Software Architect",
+  "generated_at": "2026-12-06T08:24:55.940Z",
+  "title": "Chiheb Ben Cheikh | Backend & Cloud Engineer",
   "description": "Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.",
   "structured_data": [
     {
@@ -133,7 +133,7 @@
       "@type": "ProfilePage",
       "@id": "https://www.chihebbencheikh.com/#webpage",
       "url": "https://www.chihebbencheikh.com/",
-      "name": "Chiheb Ben Cheikh | Founder & Software Architect",
+      "name": "Chiheb Ben Cheikh | Backend & Cloud Engineer",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.chihebbencheikh.com/#website"
@@ -147,7 +147,7 @@
     {
       "id": "Home",
       "heading": "Home",
-      "text": "未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Founder · Software Architect I'm Chiheb Ben Cheikh, founder of BiancoToro Technologies. I work on product engineering, agentic AI and cloud architecture. GET IN TOUCHView Work LLMRAGReActPythonFastAPITypeScriptNext.jsDocker",
+      "text": "未来電脳東京渋谷 SYS:ONLINE MODE:LLM_SECURE // Backend & Cloud Engineer I'm Chiheb Ben Cheikh, founder of BiancoToro Technologies. I work on product engineering, agentic AI and cloud architecture. GET IN TOUCHEngineering case studies LLMRAGReActPythonFastAPITypeScriptNext.jsDocker",
       "source_url": "https://www.chihebbencheikh.com/#Home",
       "links": [
         {
@@ -155,8 +155,8 @@
           "url": "https://www.chihebbencheikh.com/#Contact"
         },
         {
-          "label": "View Work",
-          "url": "https://www.chihebbencheikh.com/#Projects"
+          "label": "Engineering case studies",
+          "url": "https://www.chihebbencheikh.com/#case-studies"
         },
         {
           "label": "",
@@ -218,7 +218,7 @@
     {
       "id": "OpenSource",
       "heading": "Open Source",
-      "text": "貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Read the case studies Reliable upload confirmation →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →",
+      "text": "貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Engineering case studies Reliable upload confirmation →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →",
       "source_url": "https://www.chihebbencheikh.com/#OpenSource",
       "links": [
         {
