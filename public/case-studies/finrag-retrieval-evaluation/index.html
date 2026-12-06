@@ -33,8 +33,10 @@
       "url": "https://www.chihebbencheikh.com/"
     },
     "citation": [
+      "https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/audit.md",
       "https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M2.md",
-      "https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M3.md"
+      "https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M3.md",
+      "https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/audit_g3.md"
     ]
   }
   </script>
@@ -49,27 +51,26 @@
     <p class="eyebrow">Open-source case study</p>
     <h1>How I evaluated RAG retrieval on financial filings</h1>
     <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
-    <p class="intro">BM25 found the most evidence on my development set. On the held-out test set, it missed the evidence for more than one in four answerable questions.</p>
-    <h2>What I counted as a hit</h2>
-    <p>I built FinRAG to answer questions about five public 10-K filings. I wrote the evaluation protocol first and kept development questions separate from test questions.</p>
-    <p>Recall@5 is the share of answerable questions with reference evidence in the first five retrieved chunks. I scored answer correctness separately.</p>
-    <h2>Development set (40 answerable questions)</h2>
-    <ul>
-      <li>BM25 keyword search: 87.5%</li>
-      <li>Hybrid retrieval: 82.5%</li>
-      <li>Dense retrieval: 55%</li>
-    </ul>
-    <p>The hybrid combined BM25 and bge-small with reciprocal rank fusion. I kept BM25 for this corpus.</p>
+    <p class="intro">BM25 found the most evidence on my development set. I kept it for the held-out run, where it missed the evidence for more than one in four answerable questions. The biggest drop was on table lookups.</p>
+    <h2>Checking the questions first</h2>
+    <p>I built FinRAG to answer questions about five public 10-K filings. I wrote the evaluation protocol before building the system and kept the development and test sets separate. Each answerable question points to an exact passage in the source text so I can check what the retriever found.</p>
+    <p>Some of the early questions had the wrong reference. One bare table had rows for Domestic, Foreign and Total. The generated question treated it as tax expense, but the figures were pretax income. I checked the table references by hand and removed or corrected bad examples before freezing the dataset.</p>
+    <h2>Choosing a retriever</h2>
+    <p>I ran keyword search, dense retrieval and a hybrid on 40 answerable development questions. Each method returned five chunks. I counted a hit when one of those chunks contained the reference evidence, then scored answer correctness separately.</p>
+    <p>BM25 reached 87.5% recall@5. The hybrid reached 82.5%, and the bge-small dense retriever reached 55%. The hybrid combined the two rankings using reciprocal rank fusion.</p>
+    <p>Terms like “deferred revenue” show up in both the question and the filing, which gives keyword search a direct match. The project’s error analysis also calls out buybacks. A passage about the amount authorized and a passage about the amount spent cover the same topic and answer different questions. I kept BM25 for the test run.</p>
     <h2>BM25 on the held-out test set</h2>
-    <p>On 67 answerable questions, recall@5 fell to 73.1%. The drop was larger on questions that needed a table lookup.</p>
-    <p>I’d check whether retrieved chunks keep the relevant row, its column headers and units together.</p>
+    <p>On 67 answerable questions, BM25 reached 73.1% recall@5, below the 85% target in the protocol. On the table subset, recall fell from 85.7% in development to 63.6% on test. I’d start the next retrieval pass by checking which chunks contain the right row, column header and unit together.</p>
+    <h2>The unit can be in the header</h2>
+    <p>I ran a separate audit of the rule that checks numbers in an answer against its citations. A table can say “in millions” in the header and show <code>11,205</code> in the cell. The answer can correctly say <code>$11,205 million</code> even though the cell only contains the number.</p>
+    <p>In a development run with the guardrails off, the model produced 56 figures across 35 answers. A check that required the full scaled amount flagged eight answers. I inspected those citations. Seven had the scale written in the cited text, and the eighth included the value verbatim. All eight figures were supported.</p>
     <section class="callout" aria-label="Project enquiry">
       <h2>Discuss an AI system or architecture review</h2>
       <p><a href="https://biancotoro.com/architecture-security-review">See what I cover in a BiancoToro architecture review →</a></p>
     </section>
   </article>
   <footer>
-    <p>Sources: <a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M2.md">development retrieval comparison</a> and <a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M3.md">held-out results and error analysis</a>.</p>
+    <p><a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/audit.md">Question audit</a> · <a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M2.md">Development retrieval comparison</a> · <a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/RESULTS-M3.md">Held-out results</a> · <a href="https://github.com/ChihebBENCHEIKH1/Finrag/blob/97442073acaeb75d33178ae8c3de77c2870aad9c/eval/audit_g3.md">Number grounding audit</a></p>
     <p>Related: <a href="/case-studies/llama-cpp-json-schema/">Preserving JSON Schema constraints in llama.cpp</a>.</p>
   </footer>
 </main>
