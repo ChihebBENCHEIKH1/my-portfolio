@@ -26,7 +26,7 @@ export const textContent = {
       "Security-Minded",
       "Relentless",
     ],
-    myInfo: "Founder · Software Architect",
+    myInfo: "Backend & Cloud Engineer",
     headerTitle:
       "I'm Chiheb Ben Cheikh, founder of BiancoToro Technologies. I work on product engineering, agentic AI and cloud architecture.",
     headerDescription:
@@ -44,7 +44,7 @@ export const textContent = {
     hiringContactLabel: "Hiring for backend, cloud, or applied AI? Let’s talk.",
     businessContactLabel: "Discuss an architecture review",
     openSourceSummary: "contributions and projects",
-    caseStudiesLabel: "Read the case studies",
+    caseStudiesLabel: "Engineering case studies",
     profileFacts: [{"value": "AI", "label": "Product engineering · BiancoToro", "color": "#00f0ff", "gauge": 4}, {"value": "IST", "label": "Research master’s · ENIT", "color": "#ff007f", "gauge": 5}, {"value": "OSS", "label": "Merged contributions", "color": "#ffb800", "gauge": 6}],
     caseStudies: [
       {"title": "Reliable upload confirmation", "url": "/case-studies/reliable-upload-confirmation/"},

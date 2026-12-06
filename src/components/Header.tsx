@@ -244,7 +244,7 @@ export function Header({ titles }: { titles: any }) {
           justifyContent: "center", width: "100%",
         }}>
           <a href="#Contact" className="btn-cyber btn-solid">{t.getInTouch}</a>
-          <a href="#Projects" className="btn-pink">View Work <span aria-hidden="true">→</span></a>
+          <a href="#case-studies" className="btn-pink">{t.caseStudiesLabel} <span aria-hidden="true">→</span></a>
         </motion.div>
 
         {/* Tech stack — quiet plates; scrolls on mobile */}

@@ -17,7 +17,7 @@ const metadata = {
     path: "/",
     language: "en",
     locale: "en_US",
-    title: "Chiheb Ben Cheikh | Founder & Software Architect",
+    title: "Chiheb Ben Cheikh | Backend & Cloud Engineer",
     description: "Founder of BiancoToro Technologies. Software architecture, product engineering, agentic AI and cloud systems. Projects and open-source contributions.",
   },
   de: {

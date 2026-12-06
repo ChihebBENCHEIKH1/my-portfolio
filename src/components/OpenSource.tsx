@@ -133,7 +133,7 @@ export function OpenSource({ titles }: { titles: any }) {
             );
           })}
         </div>
-        <div style={{ marginTop: "2rem", lineHeight: 1.8 }}>
+        <div id="case-studies" role="region" aria-label={t.caseStudiesLabel} style={{ marginTop: "2rem", lineHeight: 1.8, scrollMarginTop: 72 }}>
           <p style={{ color: "rgba(224,224,232,0.85)", marginBottom: "0.75rem" }}>{t.caseStudiesLabel}</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem 1.5rem" }}>
             {t.caseStudies.map((study: { title: string; url: string }) => (
