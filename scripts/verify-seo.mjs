@@ -13,8 +13,8 @@ const pages = [
   { route: "/de/", language: "de", expectedText: "Gründer", profile: true },
   { route: "/case-studies/hugging-face-filesystem-cache/", language: "en", expectedText: "My contribution", profile: false },
   { route: "/case-studies/llama-cpp-json-schema/", language: "en", expectedText: "My contribution", profile: false },
-  { route: "/case-studies/finrag-retrieval-evaluation/", language: "en", expectedText: "Which retrieval method worked best?", profile: false },
-  { route: "/case-studies/reliable-upload-confirmation/", language: "en", expectedText: "How I verified it", profile: false },
+  { route: "/case-studies/finrag-retrieval-evaluation/", language: "en", expectedText: "BM25 on the held-out test set", profile: false },
+  { route: "/case-studies/reliable-upload-confirmation/", language: "en", expectedText: "Testing a failed publish", profile: false },
   { route: "/case-studies/graphify-rabbitmq-routing/", language: "en", expectedText: "Run the example", profile: false },
 ];
 const server = http.createServer(sirv(dist, { dev: false }));
