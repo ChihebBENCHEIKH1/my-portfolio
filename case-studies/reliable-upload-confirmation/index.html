@@ -21,7 +21,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Making file upload confirmation resilient to slow scans",
+  "headline": "Moving file scans out of the upload request",
   "description": "How I moved file scanning to a background worker and used a transactional outbox to handle failed Pub/Sub publishes.",
   "url": "https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/",
   "mainEntityOfPage": "https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/",
@@ -42,17 +42,19 @@
   </nav>
   <article>
     <p class="eyebrow">Backend and cloud case study</p>
-    <h1>Making file upload confirmation resilient to slow scans</h1>
+    <h1>Moving file scans out of the upload request</h1>
     <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
-    <p class="intro">Uploads were scanned inside the confirmation request. A busy scanner could make a mobile client time out while waiting for a verdict.</p>
-    <h2>Persisting the work before acknowledging the upload</h2>
-    <p>I moved scanning into a background worker. The API now records the queued status and the event to publish in the same database transaction. Once that commit succeeds, it returns HTTP 202 with a scan ID. A separate worker sends the event to Google Cloud Pub/Sub.</p>
-    <h2>Handling failed publishes and retries</h2>
-    <p>If publication fails, the worker records the error and schedules a retry. When it exhausts its retry budget, it retains the failed event for investigation. Clients handle the queued status and can check for a verdict later. A repeated confirmation after a clean scan returns the existing verdict and scan ID.</p>
+    <p class="intro">A slow scan could make the mobile app time out during upload confirmation. I moved scanning to a worker so the API could return a scan ID once the work was queued.</p>
+    <h2>Confirming an upload</h2>
+    <p>The API marks the scan as queued and writes an outbox event in one database transaction. After the commit, it returns HTTP 202 with the scan ID.</p>
+    <p>A worker publishes the event to Google Cloud Pub/Sub. The client can check the verdict later.</p>
+    <h2>When a publish fails</h2>
+    <p>The publisher records the error and schedules a retry. If it runs out of retries, it keeps the event for investigation.</p>
+    <p>If the client confirms again after a clean scan, the API returns the existing verdict and scan ID.</p>
     <h2>Cloud configuration</h2>
-    <p>I extended the Terraform module to support filtered Pub/Sub subscriptions and scoped a publisher’s IAM grants to a single topic. A teammate completed the production configuration and wired those settings through the top-level Terraform variables.</p>
-    <h2>How I verified it</h2>
-    <p>I verified the handoff and confirmation replay with local API tests backed by SQLite. Publisher tests simulated a Pub/Sub failure and verified that the event stayed pending with a retry scheduled. The checks cover application behavior under simulated failures.</p>
+    <p>I added filtered subscriptions to the Terraform module and limited the publisher’s IAM access to one topic. A teammate wired those settings into the production configuration.</p>
+    <h2>Testing a failed publish</h2>
+    <p>I tested the handoff and repeated confirmations locally against SQLite. In the publisher tests, I forced a Pub/Sub error and checked that the event stayed pending for a retry.</p>
     <section class="callout" aria-label="Contact">
       <h2>Discuss backend or cloud engineering</h2>
       <p><a href="https://www.linkedin.com/in/chiheb-ben-cheikh/">Hiring for backend, cloud, or applied AI? Let’s talk.</a></p>
