@@ -44,17 +44,18 @@
     <p class="eyebrow">Backend and cloud case study</p>
     <h1>Moving file scans out of the upload request</h1>
     <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
-    <p class="intro">A slow scan could make the mobile app time out during upload confirmation. I moved scanning to a worker so the API could return a scan ID once the work was queued.</p>
-    <h2>Confirming an upload</h2>
-    <p>The API marks the scan as queued and writes an outbox event in one database transaction. After the commit, it returns HTTP 202 with the scan ID.</p>
-    <p>A worker publishes the event to Google Cloud Pub/Sub. The client can check the verdict later.</p>
-    <h2>When a publish fails</h2>
-    <p>The publisher records the error and schedules a retry. If it runs out of retries, it keeps the event for investigation.</p>
-    <p>If the client confirms again after a clean scan, the API returns the existing verdict and scan ID.</p>
-    <h2>Cloud configuration</h2>
-    <p>I added filtered subscriptions to the Terraform module and limited the publisher’s IAM access to one topic. A teammate wired those settings into the production configuration.</p>
+    <p class="intro">A slow scan could make the mobile app time out during upload confirmation. The file was already in storage. The API still had to fetch it, run the scan and save the verdict before answering.</p>
+    <p>I moved the scan to a background worker. Once the API queues the scan, the app gets a scan ID. It can repeat the confirmation to check the verdict.</p>
+    <h2>What HTTP 202 means here</h2>
+    <p>The API marks the scan as queued and writes an outbox event in one database transaction. After the commit, it returns HTTP 202 with the scan ID. The two writes have to agree. If the upload is marked queued and the event is missing, the scan worker has nothing to pick up.</p>
+    <p>A phone can send the same confirmation again after a connection drops. The API updates the upload only while it is still pending. If two confirmations arrive together, the caller that loses the update reads the current state. A repeat while the scan is in progress gets HTTP 202 and the existing scan ID. After a clean scan it gets HTTP 200 and the stored verdict.</p>
+    <h2>Publishing and retries</h2>
+    <p>The publisher reads due events from the outbox and sends them to Google Cloud Pub/Sub. It locks the rows it selects and skips rows another publisher has locked. The scan subscriber picks up the published event.</p>
+    <p>If a publish fails, the publisher records the error and schedules another attempt. It increases the delay on successive failures and adds jitter so failed events spread out across the next attempts. Once an event runs out of retries, the publisher marks it as dead letter and leaves the row available for investigation.</p>
+    <p>I added filtered Pub/Sub subscriptions to the Terraform module and limited the publisher’s IAM access to one topic. A teammate wired those settings into the production configuration.</p>
     <h2>Testing a failed publish</h2>
-    <p>I tested the handoff and repeated confirmations locally against SQLite. In the publisher tests, I forced a Pub/Sub error and checked that the event stayed pending for a retry.</p>
+    <p>The local API test sends a confirmation and checks the response, the queued row and the single outbox event. It then runs the scan subscriber with a clean result. Confirming again returns the same ID and verdict without calling the scanner or adding another event.</p>
+    <p>I used SQLite for the API tests and simulated Pub/Sub failures in the publisher tests. When the publish failed, the event stayed pending, the retry count increased and the next attempt got a timestamp. A separate test checked that exhausting the retry budget marks the event as dead letter and clears its next attempt.</p>
     <section class="callout" aria-label="Contact">
       <h2>Discuss backend or cloud engineering</h2>
       <p><a href="https://www.linkedin.com/in/chiheb-ben-cheikh/">Hiring for backend, cloud, or applied AI? Let’s talk.</a></p>
