@@ -11,4 +11,14 @@ Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on dis
 - Markdown (de): https://www.chihebbencheikh.com/de/about.md
 - JSON (de): https://www.chihebbencheikh.com/de/profile.json
 
+## Engineering case studies
+
+- [Reliable upload confirmation →](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/)
+- [Kubernetes rollback lab →](https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/)
+- [HALDEN Shopify storefront →](https://www.chihebbencheikh.com/case-studies/halden-shopify-storefront/)
+- [Hugging Face filesystem caching →](https://www.chihebbencheikh.com/case-studies/hugging-face-filesystem-cache/)
+- [llama.cpp JSON Schema constraints →](https://www.chihebbencheikh.com/case-studies/llama-cpp-json-schema/)
+- [FinRAG retrieval evaluation →](https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/)
+- [Trace RabbitMQ routing keys with Graphify →](https://www.chihebbencheikh.com/case-studies/graphify-rabbitmq-routing/)
+
 JSON Schema: https://www.chihebbencheikh.com/profile.schema.json

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HALDEN bundle builder demo</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.chihebbencheikh.com/case-studies/halden-shopify-storefront/">
+  <link rel="stylesheet" href="/case-studies/styles.css">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo-cart.js" defer></script>
+  <script src="bundle-builder.js" defer></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Demo">
+    <a href="./">← Case study</a>
+  </nav>
+  <h1>Build a headphone bundle</h1>
+  <p>Sample products and a simulated cart. Variant choices and accessory selection update the total.</p>
+  <noscript><p>This interactive demo requires JavaScript.</p></noscript>
+  <bundle-builder data-currency="USD" data-locale="en-US">
+    <ul class="demo-products" aria-label="Bundle products">
+      <li class="custom-bundle__item">
+        <div>
+          <label for="headphones">Studio headphones</label>
+          <input id="headphones" type="checkbox" data-bundle-item data-variant-id="101" data-price="9900" data-locked="true" checked disabled>
+          <label class="demo-variant" for="variant">Variant</label>
+          <select id="variant" data-bundle-variant-select>
+            <option value="101" data-price="9900">Standard</option>
+            <option value="102" data-price="11900">Studio</option>
+          </select>
+        </div>
+        <span data-bundle-item-price>$99.00</span>
+      </li>
+      <li class="custom-bundle__item">
+        <label for="case">Travel case <input id="case" type="checkbox" data-bundle-item data-variant-id="201" data-price="1900" checked></label>
+        <span data-bundle-item-price>$19.00</span>
+      </li>
+    </ul>
+    <p class="demo-summary">Bundle total <strong data-bundle-total role="status">$118.00</strong></p>
+    <button type="button" data-bundle-submit>Add bundle to demo cart</button>
+    <p data-bundle-error role="alert" class="visually-hidden"></p>
+  </bundle-builder>
+  <cart-drawer>
+    <p id="cart-result" role="status"></p>
+    <pre id="cart-payload" hidden></pre>
+  </cart-drawer>
+</main>
+</body>
+</html>

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "canonical_url": "https://www.chihebbencheikh.com/de/",
   "language": "de",
-  "generated_at": "2026-12-06T11:13:01.060Z",
+  "generated_at": "2026-12-17T22:27:50.192Z",
   "title": "Chiheb Ben Cheikh | Backend & Cloud Engineer",
   "description": "Chiheb Ben Cheikh entwickelt Backend- und Cloud-Systeme. Seine Fallstudien behandeln verteilte Systeme, Entwicklerwerkzeuge und angewandte KI.",
   "structured_data": [
@@ -219,7 +219,7 @@
     {
       "id": "OpenSource",
       "heading": "Open Source",
-      "text": "貢献 05 — Open Source Open Source Gemergter PRDateisystem-Cache Hugging Face / huggingface_hub Doppelte und veraltete Verzeichniseinträge behoben, einschließlich eines Dateiabrufs, der den Ordner-Cache überschrieb. Mit Regressionstests. PythonCachingRegression tests (opens in new tab) Gemergter PRJSON-Schema-Constraints llama.cpp / ggml-org Fehler bei maskierten Bindestrichen in der JSON-Schema-Konvertierung behoben, durch den eine String-Pattern-Bedingung unbemerkt entfallen konnte. C++JSON SchemaGBNF (opens in new tab) Gemergter PRAsynchroner DataLoader Strawberry GraphQL / strawberry-graphql Den DataLoader-Dispatch-Task abbrechen, wenn alle wartenden Futures abgebrochen wurden. PythonAsyncGraphQL (opens in new tab) Offener PRMiddleware-Matcher Next.js / Vercel Template-Literal-Unterstützung für die Analyse von middleware config.matcher vorgeschlagen. Der Pull Request ist offen. TypeScriptMiddlewarei18n (opens in new tab) Offener PRPython-SAST Bandit / PyCQA Erkennung lokal definierter Markup-Unterklassen im B704-Sicherheitscheck vorgeschlagen. Der Pull Request ist offen. PythonASTSAST (opens in new tab) AutorVeröffentlichtes Paket Swiftlet / npm Ein TypeScript-Web-Framework für Node.js mit Routing, Request-Body-Parsing und CORS veröffentlicht. Node.jsTypeScriptHTTP (opens in new tab) Fallstudien lesen Zuverlässige Upload-Bestätigung (Englisch) →Hugging-Face-Dateisystem-Cache (Englisch) →llama.cpp: JSON-Schema-Constraints (Englisch) →FinRAG: Retrieval-Evaluation (Englisch) →Graphify: RabbitMQ-Routing-Keys verfolgen (Englisch) →",
+      "text": "貢献 05 — Open Source Open Source Gemergter PRDateisystem-Cache Hugging Face / huggingface_hub Doppelte und veraltete Verzeichniseinträge behoben, einschließlich eines Dateiabrufs, der den Ordner-Cache überschrieb. Mit Regressionstests. PythonCachingRegression tests (opens in new tab) Gemergter PRJSON-Schema-Constraints llama.cpp / ggml-org Fehler bei maskierten Bindestrichen in der JSON-Schema-Konvertierung behoben, durch den eine String-Pattern-Bedingung unbemerkt entfallen konnte. C++JSON SchemaGBNF (opens in new tab) Gemergter PRAsynchroner DataLoader Strawberry GraphQL / strawberry-graphql Den DataLoader-Dispatch-Task abbrechen, wenn alle wartenden Futures abgebrochen wurden. PythonAsyncGraphQL (opens in new tab) Offener PRMiddleware-Matcher Next.js / Vercel Template-Literal-Unterstützung für die Analyse von middleware config.matcher vorgeschlagen. Der Pull Request ist offen. TypeScriptMiddlewarei18n (opens in new tab) Offener PRPython-SAST Bandit / PyCQA Erkennung lokal definierter Markup-Unterklassen im B704-Sicherheitscheck vorgeschlagen. Der Pull Request ist offen. PythonASTSAST (opens in new tab) AutorVeröffentlichtes Paket Swiftlet / npm Ein TypeScript-Web-Framework für Node.js mit Routing, Request-Body-Parsing und CORS veröffentlicht. Node.jsTypeScriptHTTP (opens in new tab) Fallstudien lesen Zuverlässige Upload-Bestätigung (Englisch) →Kubernetes-Rollback-Labor (Englisch) →HALDEN-Shopify-Storefront (Englisch) →Hugging-Face-Dateisystem-Cache (Englisch) →llama.cpp: JSON-Schema-Constraints (Englisch) →FinRAG: Retrieval-Evaluation (Englisch) →Graphify: RabbitMQ-Routing-Keys verfolgen (Englisch) →",
       "source_url": "https://www.chihebbencheikh.com/de/#OpenSource",
       "links": [
         {
@@ -249,6 +249,14 @@
         {
           "label": "Zuverlässige Upload-Bestätigung (Englisch) →",
           "url": "https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/"
+        },
+        {
+          "label": "Kubernetes-Rollback-Labor (Englisch) →",
+          "url": "https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/"
+        },
+        {
+          "label": "HALDEN-Shopify-Storefront (Englisch) →",
+          "url": "https://www.chihebbencheikh.com/case-studies/halden-shopify-storefront/"
         },
         {
           "label": "Hugging-Face-Dateisystem-Cache (Englisch) →",

@@ -4,7 +4,7 @@ Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on dis
 
 Source: <https://www.chihebbencheikh.com/>
 Language: en
-Export generated: 2026-12-06T11:13:01.060Z
+Export generated: 2026-12-17T22:27:50.192Z
 JSON: <https://www.chihebbencheikh.com/profile.json>
 
 ## Home
@@ -46,7 +46,7 @@ Source: <https://www.chihebbencheikh.com/#Projects>
 
 ## Open Source
 
-貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Engineering case studies Reliable upload confirmation →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →
+貢献 05 — Open Source Open Source Merged PRFilesystem caching Hugging Face / huggingface_hub Fixed duplicated and stale directory listings, including a file lookup that replaced its folder cache. Includes regression tests. PythonCachingRegression tests (opens in new tab) Merged PRJSON Schema constraints llama.cpp / ggml-org Fixed escaped hyphens being rejected during JSON Schema conversion, which could silently discard a string pattern constraint. C++JSON SchemaGBNF (opens in new tab) Merged PRAsync DataLoader Strawberry GraphQL / strawberry-graphql Cancel the DataLoader dispatch task when all waiting futures are cancelled. PythonAsyncGraphQL (opens in new tab) Open PRMiddleware matcher Next.js / Vercel Proposed template-literal support for middleware config.matcher analysis. The pull request is open. TypeScriptMiddlewarei18n (opens in new tab) Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab) AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab) Engineering case studies Reliable upload confirmation →Kubernetes rollback lab →HALDEN Shopify storefront →Hugging Face filesystem caching →llama.cpp JSON Schema constraints →FinRAG retrieval evaluation →Trace RabbitMQ routing keys with Graphify →
 
 Source: <https://www.chihebbencheikh.com/#OpenSource>
 
@@ -57,6 +57,8 @@ Source: <https://www.chihebbencheikh.com/#OpenSource>
 - Open PRPython SAST Bandit / PyCQA Proposed detection of locally defined Markup subclasses in the B704 security check. The pull request is open. PythonASTSAST (opens in new tab): <https://github.com/PyCQA/bandit/pull/1446>
 - AuthorPublished package Swiftlet / npm Published a TypeScript web framework for Node.js with routing, request-body parsing and CORS. Node.jsTypeScriptHTTP (opens in new tab): <https://www.npmjs.com/package/@chiheb_ben_cheikh/swiftlet>
 - Reliable upload confirmation →: <https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/>
+- Kubernetes rollback lab →: <https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/>
+- HALDEN Shopify storefront →: <https://www.chihebbencheikh.com/case-studies/halden-shopify-storefront/>
 - Hugging Face filesystem caching →: <https://www.chihebbencheikh.com/case-studies/hugging-face-filesystem-cache/>
 - llama.cpp JSON Schema constraints →: <https://www.chihebbencheikh.com/case-studies/llama-cpp-json-schema/>
 - FinRAG retrieval evaluation →: <https://www.chihebbencheikh.com/case-studies/finrag-retrieval-evaluation/>

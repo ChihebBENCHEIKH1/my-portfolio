@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kubernetes rollback lab | Chiheb Ben Cheikh</title>
+  <meta name="description" content="Break a Kubernetes readiness probe, check that the old FastAPI pod stays ready, then roll back and verify the response.">
+  <meta name="author" content="Chiheb Ben Cheikh">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/">
+  <link rel="stylesheet" href="/case-studies/styles.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kubernetes rollback lab">
+  <meta property="og:description" content="Reproduce a failed FastAPI rollout in Kubernetes and verify the recovery.">
+  <meta property="og:url" content="https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/">
+  <meta property="og:image" content="https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/media/rollback-reel-poster.jpg">
+  <meta property="og:image:alt" content="The Kubernetes rollout exceeds its progress deadline after a failed readiness probe.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Reproducing a failed Kubernetes rollout",
+    "description": "Break a readiness probe in a local Kubernetes cluster and verify that the rollout can be reversed.",
+    "url": "https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/",
+    "author": {"@type":"Person","name":"Chiheb Ben Cheikh","url":"https://www.chihebbencheikh.com/"}
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav aria-label="Case study">
+    <a href="/">← Portfolio</a>
+    <a href="https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate/actions/runs/50054661182">Passing CI run ↗</a>
+  </nav>
+  <article>
+    <p class="eyebrow">Cloud engineering case study</p>
+    <h1>Reproducing a failed Kubernetes rollout</h1>
+    <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
+    <p class="intro">I built a local lab to see what stays available when a FastAPI deployment fails its readiness probe. The lab checks the old replica, rolls back the deployment, and verifies the health endpoint.</p>
+
+    <section id="rollback-reel" aria-labelledby="rollback-reel-title">
+      <h2 id="rollback-reel-title">Watch the rollout and recovery</h2>
+      <div class="case-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="media/rollback-reel-poster.jpg" aria-label="Kubernetes rollback demo from the GitHub Actions log">
+          <source src="media/kubernetes-rollback-reel.mp4" type="video/mp4">
+          <a href="media/kubernetes-rollback-reel.mp4">Download the Kubernetes rollback reel</a>
+        </video>
+      </div>
+      <p>The 19-second reel uses excerpts from the public GitHub Actions log. The steps below explain the same failure and recovery.</p>
+    </section>
+
+    <h2>Break the readiness probe</h2>
+    <ol>
+      <li>Deploy FastAPI and wait for the first pod to become ready.</li>
+      <li>Change the readiness probe to <code>/missing</code>. Kubernetes reports <code>ProgressDeadlineExceeded</code> while one replica stays available.</li>
+      <li>Run <code>kubectl rollout undo</code>. The script waits for readiness and verifies that <code>/health</code> returns <code>{"status":"OK"}</code>.</li>
+    </ol>
+
+    <h2>Run the lab</h2>
+    <p>Use Docker, kind, and kubectl. The script creates a disposable Kubernetes cluster and removes it on exit.</p>
+    <pre><code>git clone https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate.git
+cd DevSecOps-boilerplate
+bash scripts/demo-rollback.sh</code></pre>
+    <p>The public workflow recorded this failure and recovery on kind. The repo also contains a Terraform reference for Google Kubernetes Engine. Its configuration was validated without a cloud deployment.</p>
+  </article>
+  <footer>
+    <p><a href="https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate#reproduce-a-rollout-failure-and-rollback">Source and setup</a> · <a href="https://github.com/ChihebBENCHEIKH1/DevSecOps-boilerplate/actions/runs/50054661182">GitHub Actions evidence</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -77,10 +77,10 @@
 
     <h2>Run the example</h2>
     <p>The <code>orders</code> service publishes <code>orders.events.completed</code> after an order completes. The <code>billing</code> service declares the key in its bindings and dispatches the event to invoice creation. The example needs Git, Python 3.10 or newer and a shell. Graphify reads the source files, so you can run the query with no RabbitMQ server or Kotlin build.</p>
-    <pre><code>git clone https://github.com/ChihebBENCHEIKH1/graphify.git
+    <pre><code>git clone --depth 1 --branch v0.1.1 https://github.com/ChihebBENCHEIKH1/graphify.git
 cd graphify/examples/rabbitmq-routing
 python3 -m venv .venv
-.venv/bin/python -m pip install graphify-cli==0.1.0
+.venv/bin/python -m pip install https://github.com/ChihebBENCHEIKH1/graphify/releases/download/v0.1.1/graphify_cli-0.1.1-py3-none-any.whl
 
 export GRAPHIFY_ROOT="$PWD"
 export GRAPHIFY_CACHE="$PWD/out"
@@ -103,7 +103,7 @@ export GRAPHIFY_CACHE="$PWD/out"
     <p>Inspect the publisher, binding, handler and payload together. A rename in this example touches both repositories. In a deployed application, also check the actual queue bindings and rollout order. Graphify infers the edges from source conventions, including the typed broker method, the factory key list and the dispatch branch shown here. Dynamically constructed routing keys and runtime-only bindings can fall outside that analysis.</p>
   </article>
   <footer>
-    <p><a href="https://github.com/ChihebBENCHEIKH1/graphify">Graphify on GitHub</a> · <a href="https://pypi.org/project/graphify-cli/0.1.0/">graphify-cli 0.1.0 on PyPI</a></p>
+    <p><a href="https://github.com/ChihebBENCHEIKH1/graphify">Graphify on GitHub</a> · <a href="https://github.com/ChihebBENCHEIKH1/graphify/releases/tag/v0.1.1">Graphify CLI 0.1.1 release</a></p>
     <p>Related: <a href="/case-studies/finrag-retrieval-evaluation/">How I evaluated RAG retrieval on financial filings</a>.</p>
   </footer>
 </main>
