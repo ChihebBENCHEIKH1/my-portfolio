@@ -13,6 +13,8 @@
   <meta property="og:title" content="Kubernetes rollback lab">
   <meta property="og:description" content="Reproduce a failed FastAPI rollout in Kubernetes and verify the recovery.">
   <meta property="og:url" content="https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/">
+  <meta property="og:image" content="https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/media/rollback-reel-poster.jpg">
+  <meta property="og:image:alt" content="The Kubernetes rollout exceeds its progress deadline after a failed readiness probe.">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,6 +37,17 @@
     <h1>Reproducing a failed Kubernetes rollout</h1>
     <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
     <p class="intro">I built a local lab to see what stays available when a FastAPI deployment fails its readiness probe. The lab checks the old replica, rolls back the deployment, and verifies the health endpoint.</p>
+
+    <section id="rollback-reel" aria-labelledby="rollback-reel-title">
+      <h2 id="rollback-reel-title">Watch the rollout and recovery</h2>
+      <div class="case-video">
+        <video controls playsinline preload="none" width="1280" height="720" poster="media/rollback-reel-poster.jpg" aria-label="Kubernetes rollback demo from the GitHub Actions log">
+          <source src="media/kubernetes-rollback-reel.mp4" type="video/mp4">
+          <a href="media/kubernetes-rollback-reel.mp4">Download the Kubernetes rollback reel</a>
+        </video>
+      </div>
+      <p>The 19-second reel uses excerpts from the public GitHub Actions log. The steps below explain the same failure and recovery.</p>
+    </section>
 
     <h2>Break the readiness probe</h2>
     <ol>
