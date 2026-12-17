@@ -52,6 +52,7 @@
     <h1>How I evaluated RAG retrieval on financial filings</h1>
     <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
     <p class="intro">BM25 found the most evidence on my development set. I kept it for the held-out run, where it missed the evidence for more than one in four answerable questions. The biggest drop was on table lookups.</p>
+    <p><a href="https://github.com/ChihebBENCHEIKH1/Finrag#run-a-bm25-hit-and-miss">Run the FinRAG walkthrough</a> to see a cited hit and a missed table lookup using the committed corpus. The example needs no model API key.</p>
     <h2>Checking the questions first</h2>
     <p>I built FinRAG to answer questions about five public 10-K filings. I wrote the evaluation protocol before building the system and kept the development and test sets separate. Each answerable question points to an exact passage in the source text so I can check what the retriever found.</p>
     <p>Some of the early questions had the wrong reference. One bare table had rows for Domestic, Foreign and Total. The generated question treated it as tax expense, but the figures were pretax income. I checked the table references by hand and removed or corrected bad examples before freezing the dataset.</p>

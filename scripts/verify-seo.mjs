@@ -16,6 +16,8 @@ const pages = [
   { route: "/case-studies/finrag-retrieval-evaluation/", language: "en", expectedText: "BM25 on the held-out test set", profile: false },
   { route: "/case-studies/reliable-upload-confirmation/", language: "en", expectedText: "Testing a failed publish", profile: false },
   { route: "/case-studies/graphify-rabbitmq-routing/", language: "en", expectedText: "Run the example", profile: false },
+  { route: "/case-studies/kubernetes-rollback-lab/", language: "en", expectedText: "Break the readiness probe", profile: false },
+  { route: "/case-studies/halden-shopify-storefront/", language: "en", expectedText: "one cart request", profile: false },
 ];
 const server = http.createServer(sirv(dist, { dev: false }));
 await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));

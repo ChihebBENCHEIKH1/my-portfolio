@@ -80,6 +80,14 @@ export function writeProfileIndex(profiles, directory) {
     lines.push(`- Markdown (${profile.language}): ${profile.representations.markdown}`);
     lines.push(`- JSON (${profile.language}): ${profile.representations.json}`);
   }
+  const origin = new URL(first.canonical_url).origin;
+  const cases = new Map(first.sections.flatMap(section => section.links)
+    .filter(link => link.url.startsWith(origin + "/case-studies/"))
+    .map(link => [link.url, link.label]));
+  if (cases.size) {
+    lines.push("", "## Engineering case studies", "");
+    for (const [url, label] of cases) lines.push(`- [${label || url}](${url})`);
+  }
   lines.push("", `JSON Schema: ${new URL("/profile.schema.json", first.canonical_url).href}`, "");
   fs.writeFileSync(path.join(directory, "llms.txt"), lines.join("\n"), "utf8");
 }

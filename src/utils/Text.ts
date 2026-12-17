@@ -48,6 +48,8 @@ export const textContent = {
     profileFacts: [{"value": "AI", "label": "Product engineering · BiancoToro", "color": "#00f0ff", "gauge": 4}, {"value": "IST", "label": "Research master’s · ENIT", "color": "#ff007f", "gauge": 5}, {"value": "OSS", "label": "Merged contributions", "color": "#ffb800", "gauge": 6}],
     caseStudies: [
       {"title": "Reliable upload confirmation", "url": "/case-studies/reliable-upload-confirmation/"},
+      {"title": "Kubernetes rollback lab", "url": "/case-studies/kubernetes-rollback-lab/"},
+      {"title": "HALDEN Shopify storefront", "url": "/case-studies/halden-shopify-storefront/"},
       {"title": "Hugging Face filesystem caching", "url": "/case-studies/hugging-face-filesystem-cache/"},
       {"title": "llama.cpp JSON Schema constraints", "url": "/case-studies/llama-cpp-json-schema/"},
       {"title": "FinRAG retrieval evaluation", "url": "/case-studies/finrag-retrieval-evaluation/"},
@@ -308,6 +310,8 @@ export const textContent = {
     profileFacts: [{"value": "AI", "label": "Produktentwicklung · BiancoToro", "color": "#00f0ff", "gauge": 4}, {"value": "IST", "label": "Forschungsmaster · ENIT", "color": "#ff007f", "gauge": 5}, {"value": "OSS", "label": "Gemergte Beiträge", "color": "#ffb800", "gauge": 6}],
     caseStudies: [
       {"title": "Zuverlässige Upload-Bestätigung (Englisch)", "url": "/case-studies/reliable-upload-confirmation/"},
+      {"title": "Kubernetes-Rollback-Labor (Englisch)", "url": "/case-studies/kubernetes-rollback-lab/"},
+      {"title": "HALDEN-Shopify-Storefront (Englisch)", "url": "/case-studies/halden-shopify-storefront/"},
       {"title": "Hugging-Face-Dateisystem-Cache (Englisch)", "url": "/case-studies/hugging-face-filesystem-cache/"},
       {"title": "llama.cpp: JSON-Schema-Constraints (Englisch)", "url": "/case-studies/llama-cpp-json-schema/"},
       {"title": "FinRAG: Retrieval-Evaluation (Englisch)", "url": "/case-studies/finrag-retrieval-evaluation/"},
