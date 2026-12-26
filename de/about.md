@@ -4,7 +4,7 @@ Chiheb Ben Cheikh entwickelt Backend- und Cloud-Systeme. Seine Fallstudien behan
 
 Source: <https://www.chihebbencheikh.com/de/>
 Language: de
-Export generated: 2026-12-26T11:47:02.166Z
+Export generated: 2026-12-26T11:52:57.155Z
 JSON: <https://www.chihebbencheikh.com/de/profile.json>
 
 ## Home
