@@ -87,9 +87,10 @@
     </div>
     <p>The 13 scenarios also ran with other random seeds, and with weight, inertia, drag and motor lag up to 20% away from what the controller expects. All 260 flights passed their limits.</p>
 
-    <h2>The CAD model proved the first flights wrong</h2>
-    <p>The simulator first flew with a guessed weight and inertia. Then I described the drone as 73 parts in Python with build123d. With the values from that model, the drone crashed after losing a motor. Correcting its heading used up the strength it needed to stay level.</p>
-    <p>Heading correction now gets at most a quarter of what the rotors can give. Five of the flights also run on MuJoCo, a physics engine written by other people. They end in the same place.</p>
+    <h2>The CAD model exposed a crash</h2>
+    <p>The simulator first flew with a guessed weight and inertia. Then I described the drone as 73 parts in Python with build123d. With the values from that model, 8 of 60 varied flights with gusts and a dead motor failed. The worst one hit the ground at 25.5 m/s.</p>
+    <p>The motor control corrected tilt and heading together, so a wrong heading leaned the drone the wrong way. Now they are corrected apart, and a drone that runs short of strength gives up its heading first. Each change alone still fails some flights. Together, all 60 pass.</p>
+    <p>Five of the scenarios also run on MuJoCo, a physics engine written by other people. They end in the same place.</p>
 
     <h2>One simulator, also in the browser</h2>
     <p>The website runs the project's own Python files with Pyodide, and three.js draws the result. On every change, Chrome flies one flight that must match the same flight outside the browser. The price is a download of about 8 MB before the first flight.</p>
