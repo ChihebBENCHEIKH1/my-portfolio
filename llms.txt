@@ -13,6 +13,7 @@ Chiheb Ben Cheikh builds backend and cloud systems. Read his case studies on dis
 
 ## Engineering case studies
 
+- [Sky Route Sim: a drone you can break →](https://www.chihebbencheikh.com/case-studies/sky-route-sim/)
 - [Reliable upload confirmation →](https://www.chihebbencheikh.com/case-studies/reliable-upload-confirmation/)
 - [Kubernetes rollback lab →](https://www.chihebbencheikh.com/case-studies/kubernetes-rollback-lab/)
 - [HALDEN Shopify storefront →](https://www.chihebbencheikh.com/case-studies/halden-shopify-storefront/)
