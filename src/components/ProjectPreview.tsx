@@ -20,8 +20,8 @@ function GraphNode({ x, y, title, detail, glyph, accent = false }: { x: number; 
 function Drone({ image, de }: { image: string; de: boolean }) {
   // Times and speed come from the recorded S4b flight (seed 1).
   const log = de
-    ? [["60,00 s", "Ein Motor fällt aus"], ["60,26 s", "Die Drohne merkt es"], ["127 s", "Landet im Park, 0,8 m/s"]]
-    : [["60.00 s", "One motor stops"], ["60.26 s", "The drone notices"], ["127 s", "Lands in the park, 0.8 m/s"]];
+    ? [["60,00 s", "Ein Motor fällt aus"], ["60,26 s", "Die Drohne merkt es"], ["125 s", "Landet im Park, 0,8 m/s"]]
+    : [["60.00 s", "One motor stops"], ["60.26 s", "The drone notices"], ["125 s", "Lands in the park, 0.8 m/s"]];
   return <div className="preview-stage preview-drone-stage">
     <img src={image} alt="" width="1200" height="675" loading="lazy" decoding="async" />
     <div className="preview-drone-log">{log.map(([time, event]) => <div key={time}><span>{time}</span>{event}</div>)}</div>
