@@ -11,6 +11,7 @@ const canonicalOrigin = "https://www.chihebbencheikh.com";
 const pages = [
   { route: "/", language: "en", expectedText: "BiancoToro", profile: true },
   { route: "/de/", language: "de", expectedText: "Gründer", profile: true },
+  { route: "/case-studies/sky-route-sim/", language: "en", expectedText: "What this does not prove", profile: false },
   { route: "/case-studies/hugging-face-filesystem-cache/", language: "en", expectedText: "My contribution", profile: false },
   { route: "/case-studies/llama-cpp-json-schema/", language: "en", expectedText: "My contribution", profile: false },
   { route: "/case-studies/finrag-retrieval-evaluation/", language: "en", expectedText: "BM25 on the held-out test set", profile: false },

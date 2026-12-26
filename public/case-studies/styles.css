@@ -67,3 +67,32 @@
   outline: 2px solid #67e8f9;
   outline-offset: -3px;
 }
+
+.case-table {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.case-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.case-table th,
+.case-table td {
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid #26354c;
+  text-align: left;
+  vertical-align: top;
+}
+
+.case-table thead th {
+  color: #adb7c9;
+  font-weight: 400;
+}
+
+.case-table tbody th {
+  font-weight: 600;
+}

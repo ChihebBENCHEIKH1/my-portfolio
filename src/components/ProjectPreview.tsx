@@ -2,7 +2,7 @@ import "./ProjectPreview.css";
 
 import type { PreviewKind } from "./projectPreviewData";
 const NAMES: Record<PreviewKind, string> = {
-  ghostwire: "ghostwire", rag: "local intelligence", motorcycle: "the dealership",
+  drone: "sky route sim", ghostwire: "ghostwire", rag: "local intelligence", motorcycle: "the dealership",
   flowforge: "flowforge", ghostwatch: "ghostwatch", sentinel: "sentinel",
 };
 
@@ -15,6 +15,17 @@ function GraphNode({ x, y, title, detail, glyph, accent = false }: { x: number; 
     <text className="preview-node-detail" x="47" y="42">{detail}</text>
     <circle className="preview-port" cx="0" cy="30" r="3" /><circle className="preview-port" cx="128" cy="30" r="3" />
   </g>;
+}
+
+function Drone({ image, de }: { image: string; de: boolean }) {
+  // Times and speed come from the recorded S4b flight (seed 1).
+  const log = de
+    ? [["60,00 s", "Ein Motor fällt aus"], ["60,26 s", "Die Drohne merkt es"], ["127 s", "Landet im Park, 0,8 m/s"]]
+    : [["60.00 s", "One motor stops"], ["60.26 s", "The drone notices"], ["127 s", "Lands in the park, 0.8 m/s"]];
+  return <div className="preview-stage preview-drone-stage">
+    <img src={image} alt="" width="1200" height="675" loading="lazy" decoding="async" />
+    <div className="preview-drone-log">{log.map(([time, event]) => <div key={time}><span>{time}</span>{event}</div>)}</div>
+  </div>;
 }
 
 function Ghostwire({ de }: { de: boolean }) {
@@ -83,7 +94,8 @@ function Sentinel({ de }: { de: boolean }) {
 
 export function ProjectPreview({ kind, image, de }: { kind: PreviewKind; image: string; de: boolean }) {
   return <div className={`project-preview preview-${kind}`} aria-hidden="true">
-    <div className="preview-chrome"><span className="preview-window-dots"><i /><i /><i /></span><span>{NAMES[kind]}</span><span className="preview-concept-label">{de ? "KONZEPT" : "CONCEPT"}</span></div>
+    <div className="preview-chrome"><span className="preview-window-dots"><i /><i /><i /></span><span>{NAMES[kind]}</span><span className="preview-concept-label">{kind === "drone" ? "SIMULATION" : de ? "KONZEPT" : "CONCEPT"}</span></div>
+    {kind === "drone" && <Drone image={image} de={de} />}
     {kind === "ghostwire" && <Ghostwire de={de} />}
     {kind === "rag" && <Rag de={de} />}
     {kind === "motorcycle" && <Motorcycle image={image} de={de} />}

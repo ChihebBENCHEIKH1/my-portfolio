@@ -1,4 +1,5 @@
 import hero from "../assets/hero.webp";
+import skyRouteSim from "../assets/sky-route-sim.webp";
 import ragAssistant from "../assets/rag-assistant.svg";
 import ghostwire from "../assets/ghostwire.png";
 import sentinel from "../assets/sentinel-dashboard.png";
@@ -47,6 +48,7 @@ export const textContent = {
     caseStudiesLabel: "Engineering case studies",
     profileFacts: [{"value": "AI", "label": "Product engineering · BiancoToro", "color": "#00f0ff", "gauge": 4}, {"value": "IST", "label": "Research master’s · ENIT", "color": "#ff007f", "gauge": 5}, {"value": "OSS", "label": "Merged contributions", "color": "#ffb800", "gauge": 6}],
     caseStudies: [
+      {"title": "Sky Route Sim: a drone you can break", "url": "/case-studies/sky-route-sim/"},
       {"title": "Reliable upload confirmation", "url": "/case-studies/reliable-upload-confirmation/"},
       {"title": "Kubernetes rollback lab", "url": "/case-studies/kubernetes-rollback-lab/"},
       {"title": "HALDEN Shopify storefront", "url": "/case-studies/halden-shopify-storefront/"},
@@ -63,6 +65,15 @@ export const textContent = {
     role: "Flagship & AI",
 
     projects: [
+      {
+        title: "Sky Route Sim — Delivery Drone Simulator",
+        description:
+          "A simulated delivery drone that crosses a mapped island and finds a way down when motors stop, fog closes in or something blocks its path. Break it yourself: the browser runs the project's own Python code. No drone has been built.",
+        technologies: ["Python", "Flight control", "MuJoCo", "Pyodide", "three.js", "Blender"],
+        websiteURL: "https://chihebbencheikh1.github.io/sky-route-sim/",
+        preview: "drone",
+        image: skyRouteSim,
+      },
       {
         title: "Ghostwire — Live Visual API Builder",
         description:
@@ -309,6 +320,7 @@ export const textContent = {
     caseStudiesLabel: "Fallstudien lesen",
     profileFacts: [{"value": "AI", "label": "Produktentwicklung · BiancoToro", "color": "#00f0ff", "gauge": 4}, {"value": "IST", "label": "Forschungsmaster · ENIT", "color": "#ff007f", "gauge": 5}, {"value": "OSS", "label": "Gemergte Beiträge", "color": "#ffb800", "gauge": 6}],
     caseStudies: [
+      {"title": "Sky Route Sim: eine Drohne zum Kaputtmachen (Englisch)", "url": "/case-studies/sky-route-sim/"},
       {"title": "Zuverlässige Upload-Bestätigung (Englisch)", "url": "/case-studies/reliable-upload-confirmation/"},
       {"title": "Kubernetes-Rollback-Labor (Englisch)", "url": "/case-studies/kubernetes-rollback-lab/"},
       {"title": "HALDEN-Shopify-Storefront (Englisch)", "url": "/case-studies/halden-shopify-storefront/"},
@@ -325,6 +337,15 @@ export const textContent = {
     portfolioTitle: "Projekte",
     role: "Flagship & KI",
     projects: [
+      {
+        title: "Sky Route Sim — Lieferdrohnen-Simulator",
+        description:
+          "Eine simulierte Lieferdrohne, die eine kartierte Insel überquert und einen Weg nach unten findet, wenn Motoren ausfallen, Nebel aufzieht oder etwas im Weg ist. Zum Ausprobieren im Browser, mit dem Python-Code des Projekts. Es wurde keine Drohne gebaut.",
+        technologies: ["Python", "Flight control", "MuJoCo", "Pyodide", "three.js", "Blender"],
+        websiteURL: "https://chihebbencheikh1.github.io/sky-route-sim/",
+        preview: "drone",
+        image: skyRouteSim,
+      },
       {
         title: "Ghostwire — Live Visual API Builder",
         description:

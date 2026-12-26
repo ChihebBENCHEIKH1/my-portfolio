@@ -44,6 +44,10 @@
 .preview-answer strong { font: 11px "Space Grotesk", sans-serif; color: #d6d9eb; }.preview-answer p { font: 8px "Space Grotesk", sans-serif; color: #889bb1; margin: 5px 0 0; }
 .preview-source-tag { font: 7px "JetBrains Mono", monospace; color: #ae98cd; margin-left: auto; white-space: nowrap; }
 .project-art-card:is(:hover,:focus-visible) .preview-paper:not(.preview-paper-back) { transform: rotate(-2deg) translateY(-3px); }
+.preview-drone-stage { transform: none; }
+.project-art-visual .project-preview .preview-drone-stage img { width: 100%; height: 100%; object-fit: cover; object-position: 42% 45%; }
+.preview-drone-log { position: absolute; left: 14px; bottom: 14px; padding: 10px 14px; border-radius: 8px; background: #0b1321e6; color: #e4eaf4; font: 11px/1.8 "Space Grotesk", sans-serif; }
+.preview-drone-log span { display: inline-block; min-width: 58px; color: var(--project-accent); font: 10px "JetBrains Mono", monospace; }
 .preview-commerce-stage { padding: 22px 30px 28px; display: flex; align-items: center; background: radial-gradient(ellipse at bottom right, #9e693423, transparent 70%); }
 .preview-store-window { width: 100%; border: 1px solid #a59a8c45; border-radius: 8px; overflow: hidden; box-shadow: 0 12px 25px #0006; transform: perspective(700px) rotateY(-6deg) rotateX(4deg) translateY(-12px); transition: transform .6s ease; }
 .preview-store-address { display: flex; align-items: center; gap: 7px; height: 20px; padding-left: 10px; font: 6px "JetBrains Mono", monospace; color: #8696a6; background: #141b27; }

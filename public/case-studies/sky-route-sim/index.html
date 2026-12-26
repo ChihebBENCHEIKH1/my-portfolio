@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Route Sim: a drone you can break | Chiheb Ben Cheikh</title>
+  <meta name="description" content="A simulated delivery drone that finds a way down when motors stop, fog closes in or something blocks its path. Fly it in your browser.">
+  <meta name="author" content="Chiheb Ben Cheikh">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.chihebbencheikh.com/case-studies/sky-route-sim/">
+  <link rel="stylesheet" href="/case-studies/styles.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sky Route Sim: a delivery drone you can break">
+  <meta property="og:description" content="Stop a motor in your browser and watch how the simulated drone gets down.">
+  <meta property="og:url" content="https://www.chihebbencheikh.com/case-studies/sky-route-sim/">
+  <meta property="og:image" content="https://www.chihebbencheikh.com/case-studies/sky-route-sim/poster.jpg">
+  <meta property="og:image:alt" content="A simulated drone with eight rotors flies between buildings. One stopped rotor is ringed in red.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "A delivery drone you can break",
+    "description": "How a simulated delivery drone gets down after motor failures, fog, wind and surprise obstacles.",
+    "url": "https://www.chihebbencheikh.com/case-studies/sky-route-sim/",
+    "image": "https://www.chihebbencheikh.com/case-studies/sky-route-sim/poster.jpg",
+    "author": {"@type":"Person","name":"Chiheb Ben Cheikh","url":"https://www.chihebbencheikh.com/"}
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav aria-label="Case study">
+    <a href="/">← Portfolio</a>
+    <a href="https://chihebbencheikh1.github.io/sky-route-sim/">Fly it in your browser ↗</a>
+    <a href="https://github.com/ChihebBENCHEIKH1/sky-route-sim">Code on GitHub ↗</a>
+  </nav>
+  <article>
+    <p class="eyebrow">Robotics simulation case study</p>
+    <h1>A delivery drone you can break</h1>
+    <p class="byline">By <a rel="author" href="/">Chiheb Ben Cheikh</a></p>
+    <p class="intro">Sky Route Sim is a simulated delivery drone that crosses a mapped island by itself. Stop a motor, bring in fog or put a balloon in its way, and it has to find a way down. No drone has been built or flown.</p>
+
+    <section aria-labelledby="video-title">
+      <h2 id="video-title">Watch six flights</h2>
+      <div class="case-video">
+        <video controls playsinline muted preload="none" width="1920" height="1080" poster="poster.jpg" aria-label="Six simulated flights: calm air, gusts, fog, a surprise obstacle, one stopped motor and a total power loss">
+          <source src="https://chihebbencheikh1.github.io/sky-route-sim/sky-route-sim.mp4" type="video/mp4">
+          <a href="https://chihebbencheikh1.github.io/sky-route-sim/#video">Watch the video on the project site</a>
+        </video>
+      </div>
+      <p>80 seconds, no sound. Blender draws one line of the flight log for each picture, and a script compares the drone's position in Blender with the log.</p>
+    </section>
+
+    <h2>Why eight motors</h2>
+    <p>I started with one question: can the drone still be steered after a motor stops? This is the worst case, calculated with thrust at twice the weight.</p>
+    <div class="case-table">
+      <table>
+        <thead><tr><th scope="col">Motors</th><th scope="col">Lift left while level</th><th scope="col">Turning strength left</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">4</th><td>0.00 × weight</td><td>0%</td></tr>
+          <tr><th scope="row">6</th><td>1.33 × weight</td><td>0%</td></tr>
+          <tr><th scope="row">8</th><td>1.41 × weight</td><td>41%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Six motors can still carry the drone, but cannot correct it in one direction. With two dead motors out of eight, only 8 of 28 pairs leave a drone that can be steered. For the others there is a parachute.</p>
+
+    <h2>The planner cannot reach a motor</h2>
+    <ul>
+      <li><strong>The planner</strong> reads the command, finds a route and refuses places that are not on the map. It may be late or frozen.</li>
+      <li><strong>The safety layer</strong> decides 50 times a second whether to go on, slow down, avoid, go home or land. It only knows what the sensors measure, so it has to notice a dead motor by itself.</li>
+      <li><strong>The drone adapter</strong> turns that decision into eight motor speeds. The same safety tests also run on a simple ground vehicle.</li>
+    </ul>
+
+    <h2>What happens when something breaks</h2>
+    <div class="case-table">
+      <table>
+        <thead><tr><th scope="col">Flight</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">One motor stops</th><td>Noticed after 0.26 s. Lands in the nearest park at 0.8 m/s.</td></tr>
+          <tr><th scope="row">Gusts of 13 m/s</th><td>At most 1.5 m off its path.</td></tr>
+          <tr><th scope="row">Obstacle appears 20 m ahead</th><td>Flies around it, 3.55 m away.</td></tr>
+          <tr><th scope="row">Obstacle appears 8 m ahead</th><td>Passes 1.7 m away, less than the 3 m it wants.</td></tr>
+          <tr><th scope="row">All motors stop</th><td>Opens the parachute after 0.76 s. Hits the ground at 5 m/s, wherever the wind takes it.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The 13 scenarios also ran with other random seeds, and with weight, inertia, drag and motor lag up to 20% away from what the controller expects. All 260 flights passed their limits.</p>
+
+    <h2>The CAD model proved the first flights wrong</h2>
+    <p>The simulator first flew with a guessed weight and inertia. Then I described the drone as 73 parts in Python with build123d. With the values from that model, the drone crashed after losing a motor. Correcting its heading used up the strength it needed to stay level.</p>
+    <p>Heading correction now gets at most a quarter of what the rotors can give. Five of the flights also run on MuJoCo, a physics engine written by other people. They end in the same place.</p>
+
+    <h2>One simulator, also in the browser</h2>
+    <p>The website runs the project's own Python files with Pyodide, and three.js draws the result. On every change, Chrome flies one flight that must match the same flight outside the browser. The price is a download of about 8 MB before the first flight.</p>
+
+    <h2>What this does not prove</h2>
+    <ul>
+      <li>Drag, sensor noise, motor lag and parachute timing are assumed, not measured on a real drone.</li>
+      <li>An obstacle that appears closer than 7.1 m will be hit, because the drone cannot stop in time.</li>
+      <li>If the drone loses its position, it lands where it is, on a roof if there is one.</li>
+      <li>Commands are read by fixed patterns, not by a language model.</li>
+    </ul>
+  </article>
+  <footer>
+    <p><a href="https://chihebbencheikh1.github.io/sky-route-sim/">Fly it</a> · <a href="https://github.com/ChihebBENCHEIKH1/sky-route-sim">Source and setup</a> · <a href="https://github.com/ChihebBENCHEIKH1/sky-route-sim/blob/main/DESIGN.md">Design and calculations</a></p>
+  </footer>
+</main>
+</body>
+</html>

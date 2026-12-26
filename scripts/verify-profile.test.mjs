@@ -64,7 +64,7 @@ test("public profile exports preserve the current pages and remain readable with
     }
     const index = await fs.readFile(path.join(dist, "llms.txt"), "utf8");
     for (const route of ["/", "/de/"]) assert(index.includes(canonicalOrigin + route + "profile.json"));
-    for (const slug of ["kubernetes-rollback-lab", "halden-shopify-storefront", "finrag-retrieval-evaluation"]) {
+    for (const slug of ["sky-route-sim", "kubernetes-rollback-lab", "halden-shopify-storefront", "finrag-retrieval-evaluation"]) {
       assert(index.includes(`${canonicalOrigin}/case-studies/${slug}/`), `profile index lists ${slug}`);
     }
     JSON.parse(await fs.readFile(path.join(dist, "profile.schema.json"), "utf8"));

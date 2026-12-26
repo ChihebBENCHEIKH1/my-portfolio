@@ -47,13 +47,13 @@
 }
 @media (prefers-reduced-motion: reduce) { .project-art-card * { transition: none; } .project-art-card:hover img { transform: none; } }
 @media (min-width: 1000px) {
-  .project-art-featured, .project-art-card:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; }
-  .project-art-featured .project-art-top, .project-art-card:last-child .project-art-top { grid-column: 1 / -1; }
-  .project-art-featured .project-art-visual, .project-art-card:last-child .project-art-visual { grid-column: 1; height: auto; min-height: 300px; margin: 0 0 26px 24px; }
-  .project-art-featured .project-art-body, .project-art-card:last-child .project-art-body { grid-column: 2; padding: 8px 32px 26px; }
-  .project-art-featured h3, .project-art-card:last-child h3 { font-size: 29px; }
+  .project-art-featured, .project-art-card:last-child:nth-child(even) { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; }
+  .project-art-featured .project-art-top, .project-art-card:last-child:nth-child(even) .project-art-top { grid-column: 1 / -1; }
+  .project-art-featured .project-art-visual, .project-art-card:last-child:nth-child(even) .project-art-visual { grid-column: 1; height: auto; min-height: 300px; margin: 0 0 26px 24px; }
+  .project-art-featured .project-art-body, .project-art-card:last-child:nth-child(even) .project-art-body { grid-column: 2; padding: 8px 32px 26px; }
+  .project-art-featured h3, .project-art-card:last-child:nth-child(even) h3 { font-size: 29px; }
 }
 /* Each project gets its own product/architecture vignette. */
 .project-art-visual { height: 290px; }
-@media (min-width: 1000px) { .project-art-featured .project-art-visual, .project-art-card:last-child .project-art-visual { min-height: 340px; } }
+@media (min-width: 1000px) { .project-art-featured .project-art-visual, .project-art-card:last-child:nth-child(even) .project-art-visual { min-height: 340px; } }
 @media (max-width: 768px) { .project-art-visual { height: 264px; margin-inline: 12px; border-radius: 10px; } }
